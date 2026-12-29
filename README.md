@@ -51,9 +51,11 @@ The scripts write their figures to `figures/`.
 - Hata is defined for cells of 1–20 km and antenna heights of 30–200 m. The course brief fixes the height at 20 m and most dense designs give cells under 1 km, so those power values are extrapolations.
 - The model gives median path loss with no fading margin, so real transmit powers would be higher.
 
-## Team
+## Contributors
 
-Yossef Medhat Ali, Amr Hatem Sabry Elmancy, Abdelrahman Sherif Medhat, Hussein Magdy Abd Alalim, Abdelrahman Mohamed Aly, Khaled Abdelrahman Hussein, Hazem Saber, Kyrillos Nabil Gerges Ibrahim.
+**Abdelrahman Sherif Medhat** did the whole project: the planning engine, the Erlang B solvers, the GUI, the trade-off study and the report. The only exception is the course presentation, which is not in this repo.
+
+It was submitted as a course team project with Yossef Medhat Ali, Amr Hatem Sabry Elmancy, Hussein Magdy Abd Alalim, Abdelrahman Mohamed Aly, Khaled Abdelrahman Hussein, Hazem Saber and Kyrillos Nabil Gerges Ibrahim, so the report lists all eight names.
 
 ## License
 
